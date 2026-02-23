@@ -40,3 +40,6 @@ git revert <hash>              # Cria novo commit desfazendo o commit antigo
 ## 🔍 Comparações
 git diff                       # Mostra diferenças não commitadas  
 git diff --staged              # Mostra diferenças que vão ser commitadas  
+
+
+# git mer
